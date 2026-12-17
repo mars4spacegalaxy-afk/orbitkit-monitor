@@ -1,0 +1,24 @@
+{
+ "_説明": "VANGUARD 1：SGP4の検証用データ SGP4-VER.TLE の公開TLE（2000年）。運用モニタの「局の位置（設定JSON）」から読み込むと、計算欄に値が入る",
+ "satellite_name": "VANGUARD 1",
+ "epoch": "00179.78495062",
+ "inclination_deg": 34.2682,
+ "raan_deg": 348.7242,
+ "eccentricity": 0.1859667,
+ "arg_perigee_deg": 331.7664,
+ "mean_anomaly_deg": 19.3264,
+ "mean_motion_rev_per_day": 10.82419157,
+ "bstar": 2.8098e-05,
+ "start_utc": "2000-06-27T18:00:00Z",
+ "duration_s": 86400,
+ "output_every_s": 30,
+ "stations": [
+  {
+   "name": "東京（例）",
+   "lat": 35.681,
+   "lon": 139.767,
+   "alt": 40,
+   "mask_el": 5
+  }
+ ]
+}

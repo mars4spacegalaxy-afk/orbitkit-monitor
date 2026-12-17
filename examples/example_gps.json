@@ -1,0 +1,24 @@
+{
+ "_説明": "NAVSTAR 53 (USA 175)：SGP4の検証用データ SGP4-VER.TLE の公開TLE（2006年）。運用モニタの「局の位置（設定JSON）」から読み込むと、計算欄に値が入る",
+ "satellite_name": "NAVSTAR 53 (USA 175)",
+ "epoch": "06175.57071136",
+ "inclination_deg": 54.7298,
+ "raan_deg": 324.8098,
+ "eccentricity": 0.0048506,
+ "arg_perigee_deg": 266.264,
+ "mean_anomaly_deg": 93.1663,
+ "mean_motion_rev_per_day": 2.00562768,
+ "bstar": 0.0001,
+ "start_utc": "2006-06-24T13:00:00Z",
+ "duration_s": 86400,
+ "output_every_s": 30,
+ "stations": [
+  {
+   "name": "東京（例）",
+   "lat": 35.681,
+   "lon": 139.767,
+   "alt": 40,
+   "mask_el": 5
+  }
+ ]
+}

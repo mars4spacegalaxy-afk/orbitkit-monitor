@@ -1,0 +1,24 @@
+{
+ "_説明": "ISS (ZARYA)：2019年12月9日の公開TLE（sgp4パッケージの説明書の例）。運用モニタの「局の位置（設定JSON）」から読み込むと、計算欄に値が入る",
+ "satellite_name": "ISS (ZARYA)",
+ "epoch": "19343.69339541",
+ "inclination_deg": 51.6439,
+ "raan_deg": 211.2001,
+ "eccentricity": 0.0007417,
+ "arg_perigee_deg": 17.6667,
+ "mean_anomaly_deg": 85.6398,
+ "mean_motion_rev_per_day": 15.50103472,
+ "bstar": 3.8792e-05,
+ "start_utc": "2019-12-09T12:00:00Z",
+ "duration_s": 86400,
+ "output_every_s": 10,
+ "stations": [
+  {
+   "name": "東京（例）",
+   "lat": 35.681,
+   "lon": 139.767,
+   "alt": 40,
+   "mask_el": 5
+  }
+ ]
+}
